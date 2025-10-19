@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">       
+
+<!-- Bootstrap CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">    
+  <title>My Form</title>
+
+  <style>
+  #home {
+     background-color: red;
+
+     #response {
+  display: none;
+  }
+  }
+  </style>
+  </head>
+
+
+  <body>
+
+   <div id="home" class="container-fluid p-5 text-white text-center">
+  <h1 class="display-3" align="center">What North American animal are you?</h1>
+    <img src="squirrel.jpg" class="img-thumbnail w-25" alt="squirrel photo">
+
+  <hr class="my-4">
+  <p class="lead" align="center">Take this short quiz to determine which animal matches your personality!</p>
+
+</div>
+
+
+<div class="container text-center">
+
+  <p><strong>Instructions:</strong> Answer the questions below to find out which animal is your match!</p>
+
+  <form id="myform">
+
+  </div>
+<br>
+
+
+
+
+<div class="container mt-4 p-3 bg-light border rounded">
+
+  <div class="row">
+  <label style="font-family: 'Calibri', bold; padding-bottom: 24px; font-size: 28px">1) Pick your ideal day</label>
+  </div>
+
+<div class="row">
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="day" value="otter" id="beach" /><label for="beach">A day at the beach</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="day" value="squirrel" id="hike" /><label for="hike">Taking a hike</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="day" value="bobcat" id="games" /><label for="games">Playing video games</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="day" value="lion" id="gym" /><label for="gym">Working out</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="day" value="heron" id="park" /><label for="park">Relaxing at a park</label>
+</label>
+
+    
+  </div>
+</div>
+<br>
+
+
+
+<div class="container mt-4 p-3 bg-light border rounded">
+
+  <div clas="row">
+    <label style="font-family: 'Calibri', bold; padding-bottom: 24px; font-size: 28px">2) What genres of music do you like?</label>
+  </div>
+
+    <div class="row">
+    
+  <label style="padding-inline: 20px; font-size: 20px">
+    <input type="checkbox"  name="music" value="squirrel" id="country" />
+    <label for="country">Country </label>
+  </label>
+
+    <label style="padding-inline: 20px; font-size: 20px">
+<input type="checkbox" name="music" value="lion" id="rock"/>
+<label for="rock">Rock </label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="checkbox" name="music" value="heron" id="classical"/>
+<label for="classical">Classical </label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="checkbox" name="music" value="otter" id="rap"/>
+<label for="rap">Rap </label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="checkbox" name="music" value="bobcat" id="techno"/>
+<label for="techno">Techno </label>
+</label>
+
+
+    </div>
+  </div>
+</div>
+<br>
+
+
+
+
+
+
+<div class="container mt-4 p-3 bg-light border rounded">
+
+<div class="row">
+<label style="font-family: 'Calibri', bold; padding-bottom: 24px; font-size: 28px">3) Choose a superpower</label>
+  
+
+    
+    <label style="padding-inline: 20px; font-size: 20px">
+<select id="superpower">
+  <option selected disabled>Choose a super power</option>
+  <option value="heron">Flight</option>
+  <option value="lion">Super strength</option>
+  <option value="squirrel">Invisibility</option>
+  <option value="bobcat">Teleportation</option>
+  <option value="otter">Mind reading</option>
+</select>
+
+  </label>
+</div>
+</div>
+<br>
+
+
+
+
+
+
+
+<div class="container mt-4 p-3 bg-light border rounded">
+
+
+  <div class="row">
+    <div class="col-md-4">
+<label style="font-family: 'Calibri', bold; padding-bottom: 24px; font-size: 28px">4) Which food is your favorite?</label>
+    </div>
+  </div>
+
+
+  <div class="row">
+
+  <label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="food" value="lion" id="cheeseburger" /><label for="cheeseburger">Cheeseburger</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="food" value="squirrel" id="salad" /><label for="salad">Ceaser Salad</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="food" value="otter" id="lobster" /><label for="lobster">Lobster Roll</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="food" value="bobcat" id="lasagna" /><label for="lasagna">Lasagna</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="food" value="heron" id="crawfish" /><label for="crawfish">Crawfish</label>
+</label>
+
+    </div>
+  </div>
+</div>
+<br>
+
+<div class="container mt-4 p-3 bg-light border rounded">
+
+
+  <div class="row">
+    <div class="col-md-4">
+<label style="font-family: 'Calibri', bold; padding-bottom: 24px; font-size: 28px">What is your go to karaoke song?</label>
+    </div>
+  </div>
+  <div class="row">
+
+  <label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="song" value="bobcat" id="iris" /><label for="iris">"Iris" Goo goo dolls</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="song" value="squirrel" id="believe" /><label for="believe">"Believe" Cher</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="song" value="heron" id="zombie" /><label for="zombie">"Zombie" Cranberries</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="song" value="otter" id="sos" /><label for="sos">"SOS" ABBA</label>
+</label>
+
+<label style="padding-inline: 20px; font-size: 20px">
+<input type="radio" name="song" value="lion" id="fame" /><label for="fame">"Fame" David Bowie</label>
+</label>
+
+    </div>
+  </div>
+</div>
+<br>
+
+
+
+
+<div class="container mt-4 mb-5 p-3 bg-light border rounded">
+
+  <div class="align: text-center">
+
+  <input class="btn btn-primary" type="submit" value="Submit">
+  <input class="btn btn-primary" type="reset" value="Reset">
+
+  <p id="response" class="mt-4 fs-4" style="display: none;">
+  You got <span id="answer"></span>!<br>
+<img id="result-image" src="" alt="Your Animal Match" class="mx-auto d-block mt-3" style="display: none; max-width: 300px;">
+</p>
+
+  </div>
+</div>
+</form>
+
+
+</div>
+
+<script>
+  
+  
+    document.getElementById("myform").onsubmit=function() {
+       //displays the response DOM element
+      document.getElementById("response").style.display = "block";
+  
+      //resets the DOM element on submit
+      document.getElementById("answer").innerHTML = "";
+      
+
+  
+      day = document.querySelector('input[name = "day"]:checked').value;
+  
+      food = document.querySelector('input[name = "food"]:checked').value;
+  
+      song = document.querySelector('input[name = "song"]:checked').value;
+
+      power = document.getElementById("superpower").value;
+
+
+      
+  
+      // initialize score variables
+      squirrel = 0;
+      heron = 0;
+      otter = 0;
+      bobcat = 0;
+      lion = 0;
+  
+      //function to calculate score for each question
+      function eachscore(x){
+      if(x == "squirrel") { squirrel = squirrel + 1}
+      if(x == "heron") { heron = heron + 1}
+      if(x == "otter") { otter = otter + 1}
+      if(x == "bobcat") { bobcat = bobcat + 1}
+      if(x == "lion") { lion = lion + 1}
+      }
+      // for the above function, you could also change the 1 to a variable so you could give more points for certain questions
+  
+      //call function for each question
+      eachscore(eval("day"));
+      eachscore(eval("food"));
+      eachscore(eval("song"));
+      eachscore(eval("power"));
+
+  
+
+  
+
+      //checkbox score
+     const musicCheckboxes = document.querySelectorAll('input[name="music"]:checked');
+      musicCheckboxes.forEach((box) => {
+      eachscore(box.value);
+      });
+
+     
+  
+      all = [squirrel, heron, otter, bobcat, lion];
+  
+    //get the max score  in the array
+    maxscore = Math.max.apply(Math,all);
+  
+      // object holding scores and feedback
+      scores = [
+  {
+    index: 0,
+    feedback: "Squirrel",
+    description: "You're energetic, curious, and always on the move. You love to explore and stash snacks",
+    image: "newsquirrel.jpg"
+  },
+  {
+    index: 1,
+    feedback: "Great Blue Heron",
+    description: "You're calm, observant, and love solitude. You enjoy nature and take your time with decisions",
+    image: "heron.jpg"
+  },
+  {
+    index: 2,
+    feedback: "Otter",
+    description: "You're playful, social, and love the water. You bring fun and joy wherever you go",
+    image: "otter.jpg"
+  },
+  {
+    index: 3,
+    feedback: "Bobcat",
+    description: "You're independent, stealthy, and love your personal space. You’re fierce when needed",
+    image: "bobcat.jpg"
+  },
+  {
+    index: 4,
+    feedback: "Mountain Lion",
+    description: "You're confident, bold, and a natural leader. You command attention and protect your pride",
+    image: "lion.jpg"
+  }
+];
+
+  
+      //figure out which index # holds the max score
+    for(i=0; i<all.length; i++) {
+    if(all[i]==maxscore) {
+      //this gets one answer, the last one it encounters with a match
+      document.getElementById("answer").innerHTML = `<strong>${scores[i].feedback}!</strong><br>${scores[i].description}`;
+document.getElementById("result-image").src = scores[i].image;
+document.getElementById("result-image").style.display = "block";
+
+
+
+
+  
+      //this version would allow for appending multiple answers; replace statement above
+      //document.getElementById("answer").innerHTML += scores[i].feedback + "; ";
+    }
+    }
+  
+  return false; // required to not refresh the page; just leave this here
+       }// end the submit function
+  
+  
+  </script>
+  
+
+<!-- Bootstrap JS -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>    
+  </body>
+</html>
